@@ -6,8 +6,8 @@
 *RLC Chart* is a Python library that creates SVG impedance charts with
 capacitance and inductance overlays.
 """
-__version__ = '1.0.0'
-__released__ = '2022-01-25'
+__version__ = '1.1'
+__released__ = '2026-12-03'
 
 
 # License {{{1

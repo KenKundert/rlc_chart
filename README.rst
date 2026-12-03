@@ -11,8 +11,8 @@ RLC Chart
     :target: https://pypi.python.org/pypi/rlc_chart/
 
 :Author: Ken Kundert
-:Version: 1.0.0
-:Released: 2022-01-25
+:Version: 1.1
+:Released: 2026-12-03
 
 
 .. _what:
@@ -634,8 +634,8 @@ Releases
 Latest development release
 """"""""""""""""""""""""""
 
-| Version: 1.0.0
-| Released: 2022-01-25
+| Version: 1.1
+| Released: 2026-12-03
 
 1.0 (2022-01-25)
 """"""""""""""""
