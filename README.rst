@@ -637,6 +637,12 @@ Latest development release
 | Version: 1.1
 | Released: 2026-12-03
 
+1.1 (2026-12-03)
+""""""""""""""""
+
+- Apply clipping to *c* and *l* lines.
+
+
 1.0 (2022-01-25)
 """"""""""""""""
 
