@@ -380,6 +380,7 @@ class RLC_Chart(Drawing):
             self.line(
                 start = (self.to_x(f_start), self.to_y(z_start)),
                 end = (self.to_x(f_end), self.to_y(z_end)),
+                clip_path = 'url(#plotting-region)',
                 **kwargs
             )
         )

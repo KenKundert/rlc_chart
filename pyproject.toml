@@ -1,0 +1,42 @@
+[project]
+name = 'rlc_chart'
+version = '1.0.0'
+description = 'A library that renders impedance charts that include capacitance and inductance grids.'
+readme = 'README.rst'
+keywords = ['impedance', 'svg']
+authors = [
+    {name = 'Ken Kundert'},
+    {email = 'rlc_chart@nurdletech.com'}
+]
+license = "GPL-3.0-or-later"
+classifiers = [
+        'Development Status :: 5 - Production/Stable',
+        'Intended Audience :: Science/Research',
+        'Natural Language :: English',
+        'Operating System :: POSIX :: Linux',
+        'Programming Language :: Python :: 3',
+        'Topic :: Utilities',
+        'Topic :: Scientific/Engineering',
+]
+requires-python = '>=3.6'
+dependencies = [
+    'quantiphy',
+    'svgwrite'
+]
+
+[project.urls]
+repository = 'https://github.com/kenkundert/rlc_chart'
+
+[build-system]
+requires = ['flit_core >=2']
+build-backend = 'flit_core.buildapi'
+
+[tool.ruff]
+exclude = ['.tox', 'doc', 'tests', 'Diffs']
+
+[tool.ruff.lint]
+select = ['F']
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+'psf_utils/__init__.py' = ['F401']  # imported but unused
